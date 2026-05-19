@@ -1,0 +1,37 @@
+# Large local data
+Data/Raw/
+Data/Extracted Frames/
+Data/Annotated Data/
+Data/Training Data/
+RoboFlow Data/
+Annotated Data/
+Extracted Frames/
+Training Data/
+Video Data/
+
+# Model weights and generated outputs
+Model Weights/
+*.pt
+*.onnx
+*.engine
+!Model Weights/
+!Model Weights/person.pt
+
+# Large media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.rar
+!Output/videos/
+!Output/videos/out2.mp4
+
+# Python and notebook cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
